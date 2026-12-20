@@ -1,0 +1,40 @@
+# NXT Installer
+
+[H??ng d?n c?i qua Wi-Fi](https://nxt-retro-website.vercel.app/#app/launcher/wifi) ? [NXT Retro Launcher](https://github.com/SpringThong/NXT-Retro-Launcher/releases/latest)
+
+**C?i l?n ??u** tr?n TrimUI Brick Pro (TG4040) v? Smart Pro S (TG5050) ch?y ROM stock. Gi? th? microSD trong m?y. Ch?n m?t trong hai b? c?i theo thi?t b? b?n d?ng ?? k?t n?i v?i TrimUI.
+
+| Thi?t b? | T?i NXT Installer 0.1.2 | C?ch m? |
+| --- | --- | --- |
+| PC Windows x64 | [T?i ZIP ? 29,1 MB](https://github.com/SpringThong/NXT-Installer/releases/download/v0.1.2/NXT-Installer-0.1.2-Windows-x64.zip) | Gi?i n?n to?n b?, m? **NXT Installer.exe**. Gi? th? m?c `app` v? `runtime` b?n c?nh. |
+| ?i?n tho?i Android 8 tr? l?n | [T?i APK ? 374 kB](https://github.com/SpringThong/NXT-Installer/releases/download/v0.1.2/NXT-Installer-0.1.2-Android-test.apk) | M? APK tr?n ?i?n tho?i, c?i r?i m? **NXT Installer**. |
+
+??y l? b?n th?. T?p EXE ch?a k? s?, APK d?ng kh?a th? nghi?m. Ch? t?i t? d? ?n n?y. N?u ?? c? launcher, v?o **C?i ??t ? C?p nh?t qua Wi-Fi** ngay tr?n TrimUI. B? c?i kh?ng ghi ?? b?n c? v? kh?ng d?nh cho NX-Redux.
+
+## C?i trong 4 b??c
+
+1. **Chu?n b? TrimUI.** Sao l?u d? li?u quan tr?ng. Ki?m tra th? ghi ???c v? c?n kho?ng 150 MB tr?ng. Tho?t game v? USB Storage. K?t n?i c? hai thi?t b? v?o c?ng m?ng Wi-Fi ri?ng c? Internet.
+2. **B?t SSH tr?n TrimUI.** V?o **Settings ? System ? Developer ? Enable SSH**. M? **Settings ? Wi-Fi** ?? xem ??a ch? IP. V? tr? c?ng t?c c? th? kh?c theo firmware.
+3. **Ch?n ??ng m?y.** M? NXT Installer, b?m **T?m m?y** r?i ch?n IP tr?ng v?i TrimUI. N?u ch?a th?y, nh?p IP b?ng tay. B?m **Brick Pro** ho?c **Smart Pro S** ?? ?i?n th?ng tin SSH m?c ??nh. N?u ?? ??i m?t kh?u, d?ng m?t kh?u hi?n t?i. Ch?n **Ki?m tra m?y**, ??i chi?u d?u v?n tay SSH v? t?n m?y tr??c khi x?c nh?n.
+4. **C?i launcher.** Ki?m tra model v? phi?n b?n, b?m **Ti?p t?c**. Gi? m?n h?nh s?ng, ?ng d?ng m? v? Wi-Fi k?t n?i ??n khi xong. V?o **?ng d?ng ? NXT Retro Launcher** tr?n TrimUI. Kh?i ??ng l?i m?t l?n n?u ch?a th?y bi?u t??ng. T?t SSH khi d?ng xong.
+
+## Khi kh?ng k?t n?i ???c
+
+- Ki?m tra IP v? ??m b?o hai thi?t b? kh?ng ? m?ng kh?ch ho?c m?ng ?ang c?ch ly thi?t b?. B?t l?i SSH sau khi Wi-Fi k?t n?i.
+- N?u th? ch? ??c ho?c ch?a g?n, tho?t USB Storage r?i ki?m tra th? trong giao di?n g?c. Sao l?u tr??c khi s?a th?.
+- Khi c?n h? tr?, ghi r? model, firmware, Windows hay Android v? d?ng b?o l?i. Kh?ng ??ng m?t kh?u ho?c th?ng tin c? nh?n.
+
+## B? c?i t?i g??
+
+NXT Installer 0.1.2 l? c?ng c? c?i ??t. Phi?n b?n launcher ???c l?y t? [b?n ph?t h?nh m?i nh?t](https://github.com/SpringThong/NXT-Retro-Launcher/releases/latest) theo model. B? c?i ki?m tra ch? k? v? m? SHA-256, sau ?? c?i v?o `Apps/LauncherStudio` v? th?m `System/starts/92-launcher-studio.sh` tr?n th?. Firmware g?c ???c gi? nguy?n.
+
+## English
+
+Use the Windows ZIP or Android APK above for a first installation on a stock Brick Pro or Smart Pro S. Keep the card in the handheld, exit USB Storage and connect both devices to the same private Wi-Fi network. Enable SSH on the handheld. Match the IP and model in NXT Installer, verify the SSH fingerprint and confirm installation. Turn SSH off when done. For an existing installation, use the launcher's Wi-Fi update menu.
+
+## SHA-256
+
+```text
+ceea0e18e7e9566ab78e82a0138e266f467d656193ceb955967cc9d3d58edd9f  NXT-Installer-0.1.2-Windows-x64.zip
+90c20afcb0fe87fdede25bd63b6e23acbd10906222eb5d933fe04e9f8add3596  NXT-Installer-0.1.2-Android-test.apk
+```
