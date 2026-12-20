@@ -1,36 +1,38 @@
 # NXT Installer
 
-[H??ng d?n c?i qua Wi-Fi](https://nxt-retro-website.vercel.app/#app/launcher/wifi) ? [NXT Retro Launcher](https://github.com/SpringThong/NXT-Retro-Launcher/releases/latest)
+[Hướng dẫn cài qua Wi-Fi](https://nxt-retro-website.vercel.app/#app/launcher/wifi) · [NXT Retro Launcher](https://github.com/SpringThong/NXT-Retro-Launcher/releases/latest)
 
-**C?i l?n ??u** tr?n TrimUI Brick Pro (TG4040) v? Smart Pro S (TG5050) ch?y ROM stock. Gi? th? microSD trong m?y. Ch?n m?t trong hai b? c?i theo thi?t b? b?n d?ng ?? k?t n?i v?i TrimUI.
+**Cài lần đầu** trên TrimUI Brick Pro (TG4040) và Smart Pro S (TG5050) chạy ROM stock. Giữ thẻ microSD trong máy. Chọn một trong hai bộ cài theo thiết bị bạn dùng để kết nối với TrimUI.
 
-| Thi?t b? | T?i NXT Installer 0.1.2 | C?ch m? |
+| Thiết bị | Tải NXT Installer 0.1.2 | Cách mở |
 | --- | --- | --- |
-| PC Windows x64 | [T?i ZIP ? 29,1 MB](https://github.com/SpringThong/NXT-Installer/releases/download/v0.1.2/NXT-Installer-0.1.2-Windows-x64.zip) | Gi?i n?n to?n b?, m? **NXT Installer.exe**. Gi? th? m?c `app` v? `runtime` b?n c?nh. |
-| ?i?n tho?i Android 8 tr? l?n | [T?i APK ? 374 kB](https://github.com/SpringThong/NXT-Installer/releases/download/v0.1.2/NXT-Installer-0.1.2-Android-test.apk) | M? APK tr?n ?i?n tho?i, c?i r?i m? **NXT Installer**. |
+| PC Windows x64 | [Tải ZIP · 29,1 MB](https://github.com/SpringThong/NXT-Installer/releases/download/v0.1.2/NXT-Installer-0.1.2-Windows-x64.zip) | Giải nén toàn bộ, mở **NXT Installer.exe**. Giữ thư mục `app` và `runtime` bên cạnh. |
+| Điện thoại Android 8 trở lên | [Tải APK · 374 kB](https://github.com/SpringThong/NXT-Installer/releases/download/v0.1.2/NXT-Installer-0.1.2-Android-test.apk) | Mở APK trên điện thoại, cài rồi mở **NXT Installer**. |
 
-??y l? b?n th?. T?p EXE ch?a k? s?, APK d?ng kh?a th? nghi?m. Ch? t?i t? d? ?n n?y. N?u ?? c? launcher, v?o **C?i ??t ? C?p nh?t qua Wi-Fi** ngay tr?n TrimUI. B? c?i kh?ng ghi ?? b?n c? v? kh?ng d?nh cho NX-Redux.
+Video hướng dẫn chi tiết cho Windows và Android được cập nhật trên [trang hướng dẫn cài qua Wi-Fi](https://nxt-retro-website.vercel.app/#app/launcher/wifi).
 
-## C?i trong 4 b??c
+Đây là bản thử. Tệp EXE chưa ký số, APK dùng khóa thử nghiệm. Chỉ tải từ dự án này. Nếu đã có launcher, vào **Cài đặt → Cập nhật qua Wi-Fi** ngay trên TrimUI. Bộ cài không ghi đè bản cũ và không dành cho NX-Redux.
 
-1. **Chu?n b? TrimUI.** Sao l?u d? li?u quan tr?ng. Ki?m tra th? ghi ???c v? c?n kho?ng 150 MB tr?ng. Tho?t game v? USB Storage. K?t n?i c? hai thi?t b? v?o c?ng m?ng Wi-Fi ri?ng c? Internet.
-2. **B?t SSH tr?n TrimUI.** V?o **Settings ? System ? Developer ? Enable SSH**. M? **Settings ? Wi-Fi** ?? xem ??a ch? IP. V? tr? c?ng t?c c? th? kh?c theo firmware.
-3. **Ch?n ??ng m?y.** M? NXT Installer, b?m **T?m m?y** r?i ch?n IP tr?ng v?i TrimUI. N?u ch?a th?y, nh?p IP b?ng tay. B?m **Brick Pro** ho?c **Smart Pro S** ?? ?i?n th?ng tin SSH m?c ??nh. N?u ?? ??i m?t kh?u, d?ng m?t kh?u hi?n t?i. Ch?n **Ki?m tra m?y**, ??i chi?u d?u v?n tay SSH v? t?n m?y tr??c khi x?c nh?n.
-4. **C?i launcher.** Ki?m tra model v? phi?n b?n, b?m **Ti?p t?c**. Gi? m?n h?nh s?ng, ?ng d?ng m? v? Wi-Fi k?t n?i ??n khi xong. V?o **?ng d?ng ? NXT Retro Launcher** tr?n TrimUI. Kh?i ??ng l?i m?t l?n n?u ch?a th?y bi?u t??ng. T?t SSH khi d?ng xong.
+## Cài trong 4 bước
 
-## Khi kh?ng k?t n?i ???c
+1. **Chuẩn bị TrimUI.** Sao lưu dữ liệu quan trọng. Kiểm tra thẻ ghi được và còn khoảng 150 MB trống. Thoát game và USB Storage. Kết nối cả hai thiết bị vào cùng mạng Wi-Fi riêng có Internet.
+2. **Bật SSH trên TrimUI.** Vào **Settings → System → Developer → Enable SSH**. Mở **Settings → Wi-Fi** để xem địa chỉ IP. Vị trí công tắc có thể khác theo firmware.
+3. **Chọn đúng máy.** Mở NXT Installer, bấm **Tìm máy** rồi chọn IP trùng với TrimUI. Nếu chưa thấy, nhập IP bằng tay. Bấm **Brick Pro** hoặc **Smart Pro S** để điền thông tin SSH mặc định (`root` / `tina` cho Brick Pro, `root` / để trống mật khẩu cho Smart Pro S, cổng `22`). Nếu đã đổi mật khẩu, dùng mật khẩu hiện tại. Chọn **Kiểm tra máy**, đối chiếu dấu vân tay SSH và tên máy trước khi xác nhận.
+4. **Cài launcher.** Kiểm tra model và phiên bản, bấm **Tiếp tục**. Giữ màn hình sáng, ứng dụng mở và Wi-Fi kết nối đến khi xong. Vào **Ứng dụng → NXT Retro Launcher** trên TrimUI. Khởi động lại một lần nếu chưa thấy biểu tượng. Tắt SSH khi dùng xong.
 
-- Ki?m tra IP v? ??m b?o hai thi?t b? kh?ng ? m?ng kh?ch ho?c m?ng ?ang c?ch ly thi?t b?. B?t l?i SSH sau khi Wi-Fi k?t n?i.
-- N?u th? ch? ??c ho?c ch?a g?n, tho?t USB Storage r?i ki?m tra th? trong giao di?n g?c. Sao l?u tr??c khi s?a th?.
-- Khi c?n h? tr?, ghi r? model, firmware, Windows hay Android v? d?ng b?o l?i. Kh?ng ??ng m?t kh?u ho?c th?ng tin c? nh?n.
+## Khi không kết nối được
 
-## B? c?i t?i g??
+- Kiểm tra IP và đảm bảo hai thiết bị không ở mạng khách hoặc mạng đang cách ly thiết bị. Với Brick Pro, thử Wi-Fi 2,4 GHz rồi tắt bật lại SSH sau khi Wi-Fi đã kết nối.
+- Nếu thẻ chỉ đọc hoặc chưa gắn, thoát USB Storage rồi kiểm tra thẻ trong giao diện gốc. Sao lưu trước khi sửa thẻ.
+- Khi cần hỗ trợ, ghi rõ model, firmware, Windows hay Android và dòng báo lỗi. Không đăng mật khẩu hoặc thông tin cá nhân.
 
-NXT Installer 0.1.2 l? c?ng c? c?i ??t. Phi?n b?n launcher ???c l?y t? [b?n ph?t h?nh m?i nh?t](https://github.com/SpringThong/NXT-Retro-Launcher/releases/latest) theo model. B? c?i ki?m tra ch? k? v? m? SHA-256, sau ?? c?i v?o `Apps/LauncherStudio` v? th?m `System/starts/92-launcher-studio.sh` tr?n th?. Firmware g?c ???c gi? nguy?n.
+## Bộ cài tải gì?
+
+NXT Installer 0.1.2 là công cụ cài đặt. Phiên bản launcher được lấy từ [bản phát hành mới nhất](https://github.com/SpringThong/NXT-Retro-Launcher/releases/latest) theo model. Bộ cài kiểm tra chữ ký và mã SHA-256, sau đó cài vào `Apps/LauncherStudio` và thêm `System/starts/92-launcher-studio.sh` trên thẻ. Firmware gốc được giữ nguyên.
 
 ## English
 
-Use the Windows ZIP or Android APK above for a first installation on a stock Brick Pro or Smart Pro S. Keep the card in the handheld, exit USB Storage and connect both devices to the same private Wi-Fi network. Enable SSH on the handheld. Match the IP and model in NXT Installer, verify the SSH fingerprint and confirm installation. Turn SSH off when done. For an existing installation, use the launcher's Wi-Fi update menu.
+Use the Windows ZIP or Android APK above for a first installation on a stock Brick Pro or Smart Pro S. Keep the card in the handheld, exit USB Storage and connect both devices to the same private Wi-Fi network. Enable SSH on the handheld (`root` / `tina` on Brick Pro, `root` / blank password on Smart Pro S, port `22`). Match the IP and model in NXT Installer, verify the SSH fingerprint and confirm installation. Turn SSH off when done. For an existing installation, use the launcher's Wi-Fi update menu.
 
 ## SHA-256
 
